@@ -1,12 +1,20 @@
 ﻿<Window x:Class="AnalysisPoC.WpfClient.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:AnalysisPoC.WpfClient"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        Title="Analiz Servisi İstemcisi" Height="300" Width="450">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
 
+        <TextBlock Text="Platform Geneli Analiz Testi" FontSize="18" FontWeight="Bold" Margin="0,0,0,20" />
+
+        <Button Grid.Row="1" Name="BtnRunAnalysis" Content="Senaryoyu Çalıştır" Padding="10" Click="BtnRunAnalysis_Click" Background="#2196F3" Foreground="White" FontSize="14" Cursor="Hand"/>
+
+        <Border Grid.Row="2" BorderBrush="LightGray" BorderThickness="1" Margin="0,20,0,0" Padding="10" Background="#F9F9F9">
+            <TextBlock Name="TxtResult" TextWrapping="Wrap" FontSize="14" Foreground="#333333" />
+        </Border>
     </Grid>
 </Window>
